@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b0fu2d5gme5r3"]
+
+[ext_resource type="Script" uid="uid://idurjgoptqoe" path="res://manuel.gd" id="1_0684q"]
+[ext_resource type="Texture2D" uid="uid://0vkx3bxks5l3" path="res://manuel2.png" id="2_0684q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0684q"]
+size = Vector2(11.375, 10.875)
+
+[node name="NPC" type="CharacterBody2D" unique_id=928191103]
+script = ExtResource("1_0684q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=957221127]
+texture = ExtResource("2_0684q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1153669301]
+shape = SubResource("RectangleShape2D_0684q")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=744013047]
+path_postprocessing = 1
+avoidance_enabled = true
+debug_use_custom = true
+debug_path_custom_color = Color(0.09411765, 0.078431375, 1, 1)

@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c83mdyn457feo"]
+
+[node name="Control" type="Control" unique_id=1509237456]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=636299558]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Panel" unique_id=535310115]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 105.0
+offset_right = 843.0
+offset_bottom = 480.0
+theme_override_font_sizes/font_size = 50
+text = "Game Over!"
+
+[node name="Button" type="Button" parent="Panel" unique_id=592909123]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.31500003
+anchor_top = 0.537
+anchor_right = 0.31500003
+anchor_bottom = 0.537
+offset_left = -130.88004
+offset_top = -126.97601
+offset_right = 200.11996
+offset_bottom = -46.976013

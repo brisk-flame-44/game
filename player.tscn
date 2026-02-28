@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://5h4ck68rjqm7"]
+
+[ext_resource type="Texture2D" uid="uid://br0y5hg35l7xs" path="res://Safari.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://sljroyqedbi4" path="res://player.gd" id="2_onrkg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
+radius = 3.1622777
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1343783845]
+script = ExtResource("2_onrkg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=861633619]
+shape = SubResource("CircleShape2D_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=151782390]
+texture = ExtResource("1_4flbx")
+
+[node name="Camera2D" type="Camera2D" parent="Sprite2D" unique_id=987547320]
+position = Vector2(4, 0)
+zoom = Vector2(6, 6)
+position_smoothing_enabled = true
